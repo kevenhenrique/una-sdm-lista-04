@@ -1,0 +1,14 @@
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\bin\Debug\net10.0\ConsumerAdviceApi.exe
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\bin\Debug\net10.0\ConsumerAdviceApi.deps.json
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\bin\Debug\net10.0\ConsumerAdviceApi.runtimeconfig.json
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\bin\Debug\net10.0\ConsumerAdviceApi.dll
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\bin\Debug\net10.0\ConsumerAdviceApi.pdb
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.AssemblyInfoInputs.cache
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.AssemblyInfo.cs
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.csproj.CoreCompileInputs.cache
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.dll
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\refint\ConsumerAdviceApi.dll
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.pdb
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.genruntimeconfig.cache
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-04\ConsumerAdviceApi\obj\Debug\net10.0\ref\ConsumerAdviceApi.dll
